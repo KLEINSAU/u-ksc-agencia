@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KLEIN · U-KSC — Kit de mailings · Vista previa</title>
+<style>
+  :root{
+    --red:#E31E24; --ink:#0A0A0A; --n700:#404040; --n500:#737373;
+    --n200:#E5E5E5; --n100:#F5F5F4; --n50:#FAFAFA;
+    --font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    --ease:cubic-bezier(.2,0,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#EDEAE6;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.5}
+  .wrap{max-width:1480px;margin:0 auto;padding:40px 28px 120px}
+
+  .top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:22px;border-bottom:1px solid #D4D4D4}
+  .top .k{font-weight:800;font-size:34px;letter-spacing:-0.03em;line-height:1}
+  .top .band{height:6px;background:var(--red);border-radius:3px;width:56px;margin:6px 0 0}
+  .top .t{font-size:13.5px;color:var(--n500);font-weight:500;text-align:right;line-height:1.45}
+
+  h1.page{font-size:42px;font-weight:800;letter-spacing:-0.035em;margin:36px 0 6px;line-height:1.04}
+  .lead{font-size:17px;color:var(--n700);max-width:760px;margin:0 0 28px;line-height:1.55}
+  .eyebrow{display:inline-block;font-weight:700;font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:var(--red);margin-top:24px}
+
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 36px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:13.5px;padding:11px 18px;border-radius:8px;background:var(--ink);color:#fff;border:1px solid var(--ink);transition:all .15s var(--ease)}
+  .btn:hover{background:var(--red);border-color:var(--red)}
+  .btn.ghost{background:#fff;color:var(--ink)}
+  .btn.ghost:hover{background:var(--red);color:#fff;border-color:var(--red)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .tpl{background:#fff;border:1px solid var(--n200);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .tpl .head{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--n200)}
+  .tpl .head .num{font-weight:800;font-size:14px;color:var(--red);letter-spacing:0.1em}
+  .tpl .head .name{font-weight:800;font-size:16px;letter-spacing:-0.015em;flex:1;line-height:1.25}
+  .tpl .head .open{font-size:12.5px;font-weight:600;text-decoration:none;color:var(--n700);border:1px solid var(--n200);padding:6px 10px;border-radius:6px;flex-shrink:0;transition:all .15s var(--ease)}
+  .tpl .head .open:hover{background:var(--red);color:#fff;border-color:var(--red)}
+
+  .frameWrap{position:relative;background:#EDEAE6;padding:14px;height:520px;overflow:hidden}
+  .frameWrap iframe{
+    display:block;
+    width:600px;
+    height:1800px;
+    border:0;
+    transform:scale(0.5);
+    transform-origin:top left;
+    background:#fff;
+    box-shadow:0 4px 24px rgba(10,10,10,0.10);
+  }
+  .meta{padding:14px 20px 18px;border-top:1px solid var(--n200);font-size:13px;color:var(--n500);line-height:1.5}
+  .meta strong{color:var(--ink);font-weight:700}
+
+  @media (max-width: 720px){
+    h1.page{font-size:32px}
+    .frameWrap{height:420px}
+    .frameWrap iframe{transform:scale(0.42)}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="top">
+    <div>
+      <img src="assets/img/logo-klein-red.png" alt="KLEIN" width="160" height="32" style="display:block;width:160px;height:32px;border:0;">
+      <div class="band"></div>
+    </div>
+    <div class="t">U-KSC · Mailings<br>Vista previa del kit</div>
+  </div>
+
+  <h1 class="page">Mailings U-KSC.</h1>
+  <p class="lead">Cinco plantillas de email (600&nbsp;px). Esta es la línea visual y de tono — moveos por ahí.</p>
+
+  <div class="actions">
+    <a class="btn ghost" href="01_lanzamiento_A.html" target="_blank">01 · Lanzamiento A</a>
+    <a class="btn ghost" href="02_lanzamiento_B.html" target="_blank">02 · Lanzamiento B</a>
+    <a class="btn ghost" href="03_newsletter_mensual.html" target="_blank">03 · Newsletter</a>
+    <a class="btn ghost" href="04_tecnico_distribuidor.html" target="_blank">04 · Técnico</a>
+    <a class="btn ghost" href="05_invitacion_save_the_date.html" target="_blank">05 · Invitación</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="tpl">
+      <div class="head">
+        <span class="num">01</span>
+        <span class="name">Lanzamiento · A</span>
+        <a class="open" href="01_lanzamiento_A.html" target="_blank">Abrir</a>
+      </div>
+      <div class="frameWrap"><iframe src="01_lanzamiento_A.html" scrolling="no" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="tpl">
+      <div class="head">
+        <span class="num">02</span>
+        <span class="name">Lanzamiento · B</span>
+        <a class="open" href="02_lanzamiento_B.html" target="_blank">Abrir</a>
+      </div>
+      <div class="frameWrap"><iframe src="02_lanzamiento_B.html" scrolling="no" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="tpl">
+      <div class="head">
+        <span class="num">03</span>
+        <span class="name">Newsletter mensual</span>
+        <a class="open" href="03_newsletter_mensual.html" target="_blank">Abrir</a>
+      </div>
+      <div class="frameWrap"><iframe src="03_newsletter_mensual.html" scrolling="no" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="tpl">
+      <div class="head">
+        <span class="num">04</span>
+        <span class="name">Técnico distribuidor</span>
+        <a class="open" href="04_tecnico_distribuidor.html" target="_blank">Abrir</a>
+      </div>
+      <div class="frameWrap"><iframe src="04_tecnico_distribuidor.html" scrolling="no" loading="lazy"></iframe></div>
+    </div>
+
+    <div class="tpl">
+      <div class="head">
+        <span class="num">05</span>
+        <span class="name">Invitación · save the date</span>
+        <a class="open" href="05_invitacion_save_the_date.html" target="_blank">Abrir</a>
+      </div>
+      <div class="frameWrap"><iframe src="05_invitacion_save_the_date.html" scrolling="no" loading="lazy"></iframe></div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

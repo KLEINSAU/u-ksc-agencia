@@ -1,0 +1,126 @@
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KLEIN · U-KSC — Paquete para la agencia</title>
+<style>
+  :root{
+    --red:#E31E24; --ink:#0A0A0A; --n700:#404040; --n500:#737373;
+    --n300:#D4D4D4; --n200:#E5E5E5; --n100:#F5F5F4; --n50:#FAFAFA; --n0:#FFFFFF;
+    --font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    --shadow:0 1px 2px rgba(10,10,10,.04);
+    --shadow-lg:0 12px 36px rgba(10,10,10,0.08);
+    --ease:cubic-bezier(.2,0,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#EDEAE6;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased;line-height:1.5;font-size:15.5px}
+  .wrap{max-width:1100px;margin:0 auto;padding:48px 28px 96px}
+  a{color:var(--red)}
+
+  .top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:22px;border-bottom:1px solid var(--n300)}
+  .top .band{height:6px;background:var(--red);border-radius:3px;width:64px;margin:6px 0 0}
+  .top .t{font-size:13.5px;color:var(--n500);font-weight:500;text-align:right;line-height:1.45}
+
+  .hero{margin:48px 0 28px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+  .hero h1{font-size:58px;font-weight:800;letter-spacing:-0.04em;line-height:0.98;margin:0 0 18px}
+  .hero h1 em{font-style:italic;font-weight:600;color:var(--n500)}
+  .hero p{font-size:17px;color:var(--n700);line-height:1.6;margin:0 0 14px;max-width:580px}
+
+  .fact{background:#fff;border:1px solid var(--n200);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow)}
+  .fact h3{font-size:13px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+  .fact .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--n200);font-size:14px}
+  .fact .row:last-child{border-bottom:0}
+  .fact .k{color:var(--n500);font-weight:500}
+  .fact .v{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+
+  .blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:32px}
+  .block{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--n200);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s var(--ease)}
+  .block:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--n300)}
+  .block .badge{height:6px;background:var(--red);width:100%}
+  .block .ic{padding:24px 24px 0;font-size:36px;font-weight:800;letter-spacing:-0.04em;color:var(--red);line-height:1;font-variant-numeric:tabular-nums}
+  .block h3{padding:8px 24px 0;font-size:22px;font-weight:800;letter-spacing:-0.02em;line-height:1.12}
+  .block .tagline{padding:6px 24px 16px;font-size:13.5px;color:var(--n500);font-weight:500;letter-spacing:0.04em;text-transform:uppercase;line-height:1.4}
+  .block .links{padding:0 24px 24px;margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+  .block .links span{display:inline-block;font-size:12.5px;font-weight:700;padding:8px 12px;border-radius:8px;background:var(--n100);color:var(--n700);border:1px solid var(--n200)}
+  .block .links span.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .block .count{position:absolute;top:22px;right:22px;font-size:11.5px;font-weight:700;color:var(--n500);letter-spacing:0.08em;text-transform:uppercase}
+
+  @media (max-width: 980px){
+    .hero{grid-template-columns:1fr;gap:24px}
+    .blocks{grid-template-columns:1fr}
+    .hero h1{font-size:42px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="top">
+    <div>
+      <img src="assets/img/logo-klein-red.png" alt="KLEIN" width="160" height="32" style="display:block;width:160px;height:32px;border:0;">
+      
+    </div>
+    <div class="t">U-KSC · Lanzamiento<br>Paquete agencia</div>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1>U-KSC.<br></h1>
+      <p>Plantillas de publicaciones para Instagram, plantillas de mailings y los documentos oficiales del nuevo producto.</p>
+    </div>
+    <div class="fact">
+      <h3>U-KSC · Producto</h3>
+      <div class="row"><span class="k">Nombre completo</span><span class="v">U-KSC</span></div>
+      <div class="row"><span class="k">Tipo</span><span class="v">Cierre suave magnético</span></div>
+      <div class="row"><span class="k">Compatibilidad</span><span class="v">Cualquier corredera de madera</span></div>
+      <div class="row"><span class="k">Peso máximo</span><span class="v">100 kg</span></div>
+      <div class="row"><span class="k">Recorrido</span><span class="v">45 mm</span></div>
+      <div class="row"><span class="k">Ciclos certificados</span><span class="v">100.000</span></div>
+      <div class="row"><span class="k">Garantía</span><span class="v">5 años</span></div>
+      
+    </div>
+  </section>
+
+  <div class="blocks">
+
+    <a class="block" href="publicaciones/index.html">
+      <div class="badge"></div>
+      <div class="count">19 plantillas</div>
+      <div class="ic">01</div>
+      <h3>Publicaciones</h3>
+      <div class="tagline">Instagram · plantillas</div>
+      <div class="links">
+        <span class="primary">Abrir</span>
+        <span>2 carruseles · 3 posts · 4 stories</span>
+      </div>
+    </a>
+
+    <a class="block" href="mailings/index.html">
+      <div class="badge"></div>
+      <div class="count">5 plantillas</div>
+      <div class="ic">02</div>
+      <h3>Mailings</h3>
+      <div class="tagline">Email · plantillas</div>
+      <div class="links">
+        <span class="primary">Abrir</span>
+        <span>HTML email-safe</span>
+      </div>
+    </a>
+
+    <a class="block" href="producto/index.html">
+      <div class="badge"></div>
+      <div class="count">2 PDFs · 16 imágenes</div>
+      <div class="ic">03</div>
+      <h3>Producto</h3>
+      <div class="tagline">Documentación e imágenes</div>
+      <div class="links">
+        <span class="primary">Abrir</span>
+        <span>Ficha técnica · HI · Scenarios</span>
+      </div>
+    </a>
+  </div>
+
+</div>
+
+
+</body></html>
